@@ -28,7 +28,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
       const data: ProductsResponse = await res.json();
       setProducts(data.products);
-    } catch (err) {
+    } catch {
       setError("Unable to load products. Please try again.");
     } finally {
       setLoading(false);
