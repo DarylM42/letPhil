@@ -15,12 +15,10 @@ function PromoBanner() {
 
     const interval = setInterval(() => {
       setCurrentMessageIndex((prev) => (prev + 1) % messages.length);
-      console.log("Banner message rotated");
     }, 4000);
 
     return () => {
       clearInterval(interval);
-      console.log("Banner interval cleared");
     };
   }, [isVisible, messages.length]);
 

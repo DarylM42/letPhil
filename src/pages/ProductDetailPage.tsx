@@ -34,7 +34,7 @@ function ProductDetailPage() {
 
                 const data: Product = await res.json();
                 setProduct(data);
-            } catch (err) {
+            } catch {
                 if (controller.signal.aborted) return;
                 setProduct(null);
                 setError(`We couldn't find a product with id ${id}.`);
